@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121311">
+  <meta name="description" content="Discover a more considered way to buy your next car at Carrio Motors. Explore exceptional vehicles, expert advice, and transparent ownership.">
+  <title>Carrio Motors | Drive Your Dream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"><span class="loader-mark">C<span>.</span></span><span class="loader-line"></span></div>
+  <header class="site-header" id="top">
+    <nav class="navbar navbar-inverse navbar-fixed-top" aria-label="Main navigation">
+      <div class="container-fluid nav-shell">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand brand-lockup" href="#home" aria-label="Carrio Motors home"><span class="brand-symbol">C<span>.</span></span><span class="brand-wordmark">CARRIO <small>MOTORS</small></span></a>
+          <div class="visitor-counter" title="Local browser demo; real cross-user counts need backend analytics"><i class="fa fa-eye" aria-hidden="true"></i><span>VISITORS</span><strong id="visitor-count">00001</strong></div>
+        </div>
+        <div class="collapse navbar-collapse" id="main-nav">
+          <ul class="nav navbar-nav navbar-right">
+            <li class="active"><a href="#home">Home</a></li>
+            <li><a href="#brands">Our Brands</a></li>
+            <li><a href="#cars">All Cars</a></li>
+            <li><a href="#performance">Performance</a></li>
+            <li><a href="#warranty">Warranty</a></li>
+            <li><a href="#finance">Finance</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home" aria-label="Carrio Motors introduction">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=88">
+        <source src="videos/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-scrim"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow">A different kind of drive</p>
+        <h1>DRIVE YOUR<br><em>DREAM.</em></h1>
+        <p class="hero-subtitle">Discover Excellence. Experience Performance.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#cars">Explore Cars <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a><a class="btn btn-ghost" href="#contact">Book a Test Drive</a></div>
+      </div>
+      <div class="hero-caption"><span>01</span><span class="caption-rule"></span><span>CURATED AUTOMOTIVE, CONSIDERED OWNERSHIP</span></div>
+      <a class="scroll-cue" href="#brands" aria-label="Scroll to our brands"><span>SCROLL TO EXPLORE</span><i class="fa fa-long-arrow-down" aria-hidden="true"></i></a>
+      <div class="hero-index">CARRIO <span>01 / 09</span></div>
+    </section>
+
+    <section class="section brands-section" id="brands">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">A world of distinction</p><h2>Find your <em>marque.</em></h2></div><p class="section-intro">Twelve celebrated names. One considered destination. Choose a marque to explore its current collection.</p></div>
+        <div class="brand-grid" id="brand-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section inventory-section" id="cars">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">The Carrio collection</p><h2>Exceptional by <em>nature.</em></h2></div><p class="section-intro">A hand-selected collection, with the details that matter made clear.</p></div>
+        <div class="inventory-toolbar reveal">
+          <label class="search-field"><i class="fa fa-search" aria-hidden="true"></i><input id="car-search" type="search" placeholder="Search make or model" aria-label="Search cars by make or model"></label>
+          <select id="brand-filter" aria-label="Filter by brand"><option value="">All marques</option></select>
+          <select id="price-filter" aria-label="Filter by price"><option value="">Any price</option><option value="50000">Under $50,000</option><option value="75000">Under $75,000</option><option value="100000">Under $100,000</option><option value="150000">Under $150,000</option></select>
+          <select id="fuel-filter" aria-label="Filter by fuel type"><option value="">Any powertrain</option><option>Petrol</option><option>Hybrid</option><option>Electric</option></select>
+          <select id="transmission-filter" aria-label="Filter by transmission"><option value="">Any transmission</option><option>Automatic</option><option>8-speed automatic</option><option>9-speed automatic</option><option>4-speed automatic</option><option>8-speed PDK</option><option>e-CVT</option><option>Single-speed</option></select>
+          <button class="filter-reset" id="reset-filters" type="button" aria-label="Reset filters" title="Reset filters"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+        </div>
+        <div class="filter-status"><span id="results-count">Loading collection…</span><span class="status-note"><i class="fa fa-check-circle" aria-hidden="true"></i> Every vehicle considered</span></div>
+        <div class="car-grid" id="car-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden><i class="fa fa-car" aria-hidden="true"></i><h3>No matching vehicles</h3><p>Try adjusting your filters to see more of the collection.</p><button class="btn btn-outline-dark" id="empty-reset" type="button">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="performance-section" id="performance">
+      <div class="container">
+        <div class="section-heading section-heading-light reveal"><div><p class="eyebrow">Choose your character</p><h2>Made for the <em>feeling.</em></h2></div><p class="section-intro">From quiet refinement to open-road exhilaration, find the drive that feels like yours.</p></div>
+        <div class="performance-grid">
+          <article class="performance-card performance-large reveal" data-category="Luxury Cars" style="--category-image:url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1300&q=85')"><div class="performance-copy"><span>01 / REFINED</span><h3>Luxury Cars</h3><p>Crafted cabins. Effortless capability. A more personal kind of comfort.</p><button class="text-link category-link" data-category="Luxury Cars">Explore collection <i class="fa fa-long-arrow-right" aria-hidden="true"></i></button></div></article>
+          <article class="performance-card reveal" data-category="Sports Cars" style="--category-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1100&q=85')"><div class="performance-copy"><span>02 / UNMISTAKABLE</span><h3>Sports Cars</h3><p>Precision engineering, made to stir the senses.</p><button class="text-link category-link" data-category="Sports Cars">Explore collection <i class="fa fa-long-arrow-right" aria-hidden="true"></i></button></div></article>
+          <article class="performance-card reveal" data-category="SUVs" style="--category-image:url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85')"><div class="performance-copy"><span>03 / CAPABLE</span><h3>SUVs</h3><p>More room for the road ahead, wherever it leads.</p><button class="text-link category-link" data-category="SUVs">Explore collection <i class="fa fa-long-arrow-right" aria-hidden="true"></i></button></div></article>
+          <article class="performance-card reveal" data-category="Electric Vehicles" style="--category-image:url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1100&q=85')"><div class="performance-copy"><span>04 / FORWARD</span><h3>Electric Vehicles</h3><p>Thoughtful technology. A quieter kind of progress.</p><button class="text-link category-link" data-category="Electric Vehicles">Explore collection <i class="fa fa-long-arrow-right" aria-hidden="true"></i></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section warranty-section" id="warranty">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">Confidence, included</p><h2>Protection with <em>perspective.</em></h2></div><p class="section-intro">Our team will help you understand the cover that comes with your next vehicle, and the options available to extend it.</p></div>
+        <div class="warranty-note"><i class="fa fa-info-circle" aria-hidden="true"></i><span>Illustrative manufacturer coverage only. Actual terms, exclusions, and eligibility vary by brand, model, model year, and vehicle condition. Confirm current details with the manufacturer and your Carrio advisor.</span></div>
+        <div class="table-responsive warranty-table-wrap reveal"><table class="table warranty-table"><thead><tr><th>Marque</th><th>General vehicle</th><th>Powertrain / engine</th><th>Additional benefits</th></tr></thead><tbody>
+          <tr><td>BMW</td><td>4 years / 50,000 mi</td><td>4 years / 50,000 mi</td><td>Roadside assistance</td></tr><tr><td>Audi</td><td>4 years / 50,000 mi</td><td>4 years / 50,000 mi</td><td>Roadside assistance</td></tr><tr><td>Hyundai</td><td>5 years / 60,000 mi</td><td>10 years / 100,000 mi*</td><td>Complimentary maintenance*</td></tr><tr><td>Jeep</td><td>3 years / 36,000 mi</td><td>5 years / 60,000 mi*</td><td>Roadside assistance*</td></tr><tr><td>Suzuki</td><td>3 years / 36,000 mi</td><td>5 years / 60,000 mi*</td><td>Roadside assistance*</td></tr><tr><td>Kia</td><td>5 years / 60,000 mi</td><td>10 years / 100,000 mi*</td><td>Roadside assistance*</td></tr><tr><td>MG Motors</td><td>7 years / 80,000 mi*</td><td>7 years / 80,000 mi*</td><td>Roadside assistance*</td></tr><tr><td>Mercedes-Benz</td><td>4 years / 50,000 mi</td><td>4 years / 50,000 mi</td><td>Roadside assistance</td></tr><tr><td>Toyota</td><td>3 years / 36,000 mi</td><td>5 years / 60,000 mi</td><td>Hybrid component cover*</td></tr><tr><td>Honda</td><td>3 years / 36,000 mi</td><td>5 years / 60,000 mi</td><td>Hybrid component cover*</td></tr><tr><td>Porsche</td><td>4 years / 50,000 mi</td><td>4 years / 50,000 mi</td><td>Roadside assistance</td></tr><tr><td>Land Rover</td><td>4 years / 50,000 mi</td><td>4 years / 50,000 mi</td><td>Roadside assistance</td></tr></tbody></table></div>
+        <p class="fine-print">*Coverage can be limited by ownership, transfer, use, or other conditions. Figures are examples for comparison and are not an offer or guarantee.</p>
+      </div>
+    </section>
+
+    <section class="finance-section" id="finance">
+      <div class="container finance-layout">
+        <div class="finance-copy reveal"><p class="eyebrow">Ownership, made clear</p><h2>A better way to <em>get there.</em></h2><p>Explore flexible financing pathways shaped around your vehicle and your plans. Carrio Motors works with a selection of lending partners; final approval and terms are set by the lender.</p>
+          <div class="finance-points"><div><span class="point-number">01</span><div><h3>Competitive options</h3><p>Compare available terms from participating lenders.</p></div></div><div><span class="point-number">02</span><div><h3>Personal guidance</h3><p>Our finance specialists help make each step understandable.</p></div></div><div><span class="point-number">03</span><div><h3>Clear estimates</h3><p>Start with a simple estimate. No commitment required.</p></div></div></div>
+        </div>
+        <div class="emi-panel reveal"><div class="emi-heading"><div><p class="eyebrow">Plan your purchase</p><h3>Monthly estimate</h3></div><i class="fa fa-calculator" aria-hidden="true"></i></div>
+          <div class="form-group"><label for="emi-price">Vehicle price</label><div class="input-with-prefix"><span>$</span><input id="emi-price" type="number" min="1" step="500" value="58900"></div></div>
+          <div class="form-group"><label for="emi-down">Down payment</label><div class="input-with-prefix"><span>$</span><input id="emi-down" type="number" min="0" step="500" value="10000"></div></div>
+          <div class="form-row"><div class="form-group"><label for="emi-rate">Interest rate (APR)</label><div class="input-with-suffix"><input id="emi-rate" type="number" min="0" max="40" step="0.1" value="6.9"><span>%</span></div></div><div class="form-group"><label for="emi-term">Loan duration</label><select id="emi-term"><option value="36">36 months</option><option value="48">48 months</option><option value="60" selected>60 months</option><option value="72">72 months</option><option value="84">84 months</option></select></div></div>
+          <div class="emi-result"><span>Estimated monthly payment</span><strong id="emi-monthly">$0</strong><small>Estimate excludes taxes, fees, insurance, and lender-specific terms.</small></div>
+          <a class="emi-contact" href="#contact">Discuss finance options <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="finance-schemes reveal"><div class="scheme-heading"><div><p class="eyebrow">Illustrative examples</p><h3>Ways to make it yours.</h3></div><span>Subject to lender approval</span></div><div class="table-responsive"><table class="table scheme-table"><thead><tr><th>Marque / model</th><th>Example down payment</th><th>Example APR</th><th>Term</th></tr></thead><tbody><tr><td>BMW 330i M Sport</td><td>$10,000</td><td>6.9%</td><td>60 months</td></tr><tr><td>Hyundai IONIQ 5 Limited</td><td>$8,000</td><td>5.9%</td><td>60 months</td></tr><tr><td>Mercedes-Benz C 300</td><td>$12,000</td><td>6.4%</td><td>72 months</td></tr><tr><td>Honda CR-V Sport Touring</td><td>$7,500</td><td>5.9%</td><td>60 months</td></tr></tbody></table></div><p class="fine-print">Illustrative financing examples only, not a credit offer or guarantee. Rates, down payments, and terms vary by applicant, vehicle, lender, and location.</p></div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">A closer look</p><h2>Life in the <em>driver's seat.</em></h2></div><p class="section-intro">A glimpse of the machines, spaces, and moments that make the Carrio experience.</p></div>
+        <div class="gallery-toolbar reveal" role="group" aria-label="Filter gallery images"><button class="gallery-filter active" data-filter="all">All moments</button><button class="gallery-filter" data-filter="Luxury">Luxury</button><button class="gallery-filter" data-filter="Sports">Sports</button><button class="gallery-filter" data-filter="SUV">SUV</button><button class="gallery-filter" data-filter="Showroom">Showroom</button><button class="gallery-filter" data-filter="Customer">Customers</button><button class="gallery-filter" data-filter="Events">Events</button></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image" role="img" aria-label="Modern luxury car in a city at dusk"></div>
+      <div class="about-content"><div class="about-inner reveal"><p class="eyebrow">The Carrio point of view</p><h2>More than a<br><em>destination.</em></h2><p class="about-lead">A great car deserves a better experience around it.</p><p>Carrio Motors was founded on a simple belief: choosing your next vehicle should feel as considered as driving it. Since opening our doors, we have brought remarkable marques together with people who care about the details.</p><p>Today, our specialists help drivers explore, compare, and care for vehicles with thoughtful advice and service that continues well beyond delivery.</p><div class="about-values"><div><span>OUR MISSION</span><p>Make every step of ownership more personal, transparent, and rewarding.</p></div><div><span>OUR VISION</span><p>Be the most trusted home for exceptional automotive experiences.</p></div></div></div></div>
+      <div class="stats-band"><div class="container stats-grid"><div class="stat-item"><strong data-count="240" data-suffix="+">0</strong><span>Cars in collection</span></div><div class="stat-item"><strong data-count="12">0</strong><span>Celebrated marques</span></div><div class="stat-item"><strong data-count="4">0</strong><span>Showrooms</span></div><div class="stat-item"><strong data-count="8500" data-suffix="+">0</strong><span>Happy customers</span></div><div class="stat-item"><strong data-count="6">0</strong><span>Service centers</span></div></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">Your next conversation</p><h2>Let's talk <em>motoring.</em></h2></div><p class="section-intro">Have a question, or found the one? Our team is ready when you are.</p></div>
+        <div class="contact-layout">
+          <div class="contact-details reveal"><div class="contact-item"><span class="contact-icon"><i class="fa fa-map-marker" aria-hidden="true"></i></span><div><h3>Visit our flagship</h3><p>1800 Grand Avenue<br>Los Angeles, CA 90015</p></div></div><div class="contact-item"><span class="contact-icon"><i class="fa fa-phone" aria-hidden="true"></i></span><div><h3>Call our team</h3><a href="tel:+12135550184">+1 (213) 555-0184</a></div></div><div class="contact-item"><span class="contact-icon"><i class="fa fa-envelope-o" aria-hidden="true"></i></span><div><h3>Write to us</h3><a href="mailto:hello@carriomotors.example">hello@carriomotors.example</a></div></div><div class="contact-item"><span class="contact-icon"><i class="fa fa-clock-o" aria-hidden="true"></i></span><div><h3>Showroom hours</h3><p>Mon–Sat, 9:00 AM–7:00 PM<br>Sunday, 11:00 AM–5:00 PM</p></div></div>
+            <div class="map-frame"><iframe title="Map showing Carrio Motors flagship location" src="https://maps.google.com/maps?q=1800%20Grand%20Avenue%2C%20Los%20Angeles%2C%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate><div class="form-title"><h3>Send an enquiry</h3><p>Fields marked <span>*</span> are required.</p></div><div class="form-row"><div class="form-group"><label for="contact-name">Full name *</label><input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your name"></div><div class="form-group"><label for="contact-email">Email address *</label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div></div><div class="form-row"><div class="form-group"><label for="contact-phone">Phone number</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 000-0000"></div><div class="form-group"><label for="contact-subject">Subject *</label><select id="contact-subject" name="subject" required><option value="">Choose a topic</option><option>Vehicle enquiry</option><option>Book a test drive</option><option>Finance options</option><option>Service and warranty</option><option>Other</option></select></div></div><div class="form-group"><label for="contact-message">Message *</label><textarea id="contact-message" name="message" rows="5" required minlength="10" placeholder="How can we help?"></textarea></div><button class="btn btn-gold form-submit" type="submit">Send enquiry <i class="fa fa-long-arrow-right" aria-hidden="true"></i></button><div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div><p class="demo-disclaimer">Frontend demo: your enquiry is validated and simulated in this browser; it is not sent to or stored by Carrio Motors.</p></form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-main"><div class="footer-brand"><a class="brand-lockup" href="#home"><span class="brand-symbol">C<span>.</span></span><span class="brand-wordmark">CARRIO <small>MOTORS</small></span></a><p>A more considered way to discover, drive, and care for the car you love.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa fa-instagram"></i></a><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa fa-facebook"></i></a><a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a></div></div>
+      <div class="footer-column"><h3>Explore</h3><a href="#brands">Our Brands</a><a href="#cars">All Cars</a><a href="#performance">Performance</a><a href="#gallery">Gallery</a><a href="#about">About Carrio</a></div>
+      <div class="footer-column"><h3>Our Marques</h3><a href="#cars" data-brand-link="BMW">BMW</a><a href="#cars" data-brand-link="Audi">Audi</a><a href="#cars" data-brand-link="Hyundai">Hyundai</a><a href="#cars" data-brand-link="Jeep">Jeep</a><a href="#cars" data-brand-link="Suzuki">Suzuki</a><a href="#cars" data-brand-link="Kia">Kia</a><a href="#cars" data-brand-link="MG Motors">MG Motors</a><a href="#cars" data-brand-link="Mercedes-Benz">Mercedes-Benz</a><a href="#cars" data-brand-link="Toyota">Toyota</a><a href="#cars" data-brand-link="Honda">Honda</a><a href="#cars" data-brand-link="Porsche">Porsche</a><a href="#cars" data-brand-link="Land Rover">Land Rover</a></div>
+      <div class="footer-column"><h3>Ownership</h3><a href="#finance">Finance options</a><a href="#warranty">Warranty guide</a><a href="#contact">Service centers</a><a href="#contact">Contact our team</a><a href="#contact">Book a test drive</a></div>
+      <div class="footer-column footer-support"><h3>Good to know</h3><button type="button" class="footer-legal" data-toggle="modal" data-target="#legal-modal" data-legal="privacy">Privacy policy</button><button type="button" class="footer-legal" data-toggle="modal" data-target="#legal-modal" data-legal="terms">Terms &amp; conditions</button><a href="#contact">Accessibility</a><a href="#top">Sitemap</a></div>
+    </div><div class="footer-bottom"><span>© <span id="copyright-year"></span> Carrio Motors. All rights reserved.</span><span class="footer-location">1800 Grand Avenue, Los Angeles, CA</span><span class="visitor-disclosure">Visitor count is local to this browser; accurate cross-user totals need backend analytics.</span><a href="#top">Back to top <i class="fa fa-arrow-up" aria-hidden="true"></i></a></div></div>
+  </footer>
+
+  <div class="live-ticker" aria-label="Current date and time and location"><div class="ticker-inner"><span class="ticker-brand"><i class="fa fa-circle" aria-hidden="true"></i> CARRIO LIVE</span><span id="ticker-date">--</span><span class="ticker-time" id="ticker-time">--:--:--</span><button type="button" id="location-button" class="location-button"><i class="fa fa-map-marker" aria-hidden="true"></i> <span id="ticker-location">Location not shared</span><small>Share location</small></button></div></div>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></button>
+
+  <div class="modal fade vehicle-modal" id="vehicle-modal" tabindex="-1" role="dialog" aria-labelledby="vehicle-modal-title"><div class="modal-dialog modal-lg" role="document"><div class="modal-content"><button type="button" class="modal-close" data-dismiss="modal" aria-label="Close"><i class="fa fa-times"></i></button><div id="vehicle-modal-content"></div></div></div></div>
+  <div class="modal fade gallery-modal" id="gallery-modal" tabindex="-1" role="dialog" aria-label="Gallery image preview"><div class="modal-dialog" role="document"><div class="modal-content"><button type="button" class="modal-close" data-dismiss="modal" aria-label="Close"><i class="fa fa-times"></i></button><img id="gallery-modal-image" alt=""><p id="gallery-modal-caption"></p></div></div></div>
+  <div class="modal fade" id="legal-modal" tabindex="-1" role="dialog" aria-labelledby="legal-title"><div class="modal-dialog" role="document"><div class="modal-content legal-modal-content"><button type="button" class="modal-close" data-dismiss="modal" aria-label="Close"><i class="fa fa-times"></i></button><p class="eyebrow">Carrio Motors</p><h2 id="legal-title">Information</h2><div id="legal-copy"></div><p class="fine-print">This demonstration website does not collect or transmit personal information.</p></div></div></div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="js/ajax.js"></script>
+  <script src="js/vehicles.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
